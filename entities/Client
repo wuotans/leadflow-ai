@@ -1,0 +1,65 @@
+{
+  "name": "Client",
+  "type": "object",
+  "properties": {
+    "company_name": {
+      "type": "string",
+      "description": "Nome da empresa"
+    },
+    "contact_name": {
+      "type": "string",
+      "description": "Nome do contato principal"
+    },
+    "email": {
+      "type": "string",
+      "description": "Email do cliente"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Telefone do cliente"
+    },
+    "plan": {
+      "type": "string",
+      "enum": [
+        "basico",
+        "profissional",
+        "premium"
+      ],
+      "default": "basico",
+      "description": "Plano contratado"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ativo",
+        "inativo",
+        "trial",
+        "cancelado"
+      ],
+      "default": "trial",
+      "description": "Status da conta"
+    },
+    "segment": {
+      "type": "string",
+      "enum": [
+        "clinica",
+        "imobiliaria",
+        "loja",
+        "advogado",
+        "contador",
+        "academia",
+        "restaurante",
+        "outro"
+      ],
+      "description": "Segmento do cliente"
+    },
+    "monthly_value": {
+      "type": "number",
+      "description": "Valor mensal do plano"
+    }
+  },
+  "required": [
+    "company_name",
+    "email"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Payment",
+  "type": "object",
+  "properties": {
+    "client_id": {
+      "type": "string",
+      "description": "ID do cliente"
+    },
+    "amount": {
+      "type": "number",
+      "description": "Valor do pagamento"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pago",
+        "pendente",
+        "atrasado",
+        "cancelado"
+      ],
+      "default": "pendente",
+      "description": "Status do pagamento"
+    },
+    "payment_date": {
+      "type": "string",
+      "format": "date",
+      "description": "Data do pagamento"
+    },
+    "method": {
+      "type": "string",
+      "enum": [
+        "pix",
+        "cartao",
+        "boleto"
+      ],
+      "description": "M\u00e9todo de pagamento"
+    },
+    "plan": {
+      "type": "string",
+      "enum": [
+        "basico",
+        "profissional",
+        "premium"
+      ],
+      "description": "Plano referente"
+    }
+  },
+  "required": [
+    "client_id",
+    "amount"
+  ]
+}
